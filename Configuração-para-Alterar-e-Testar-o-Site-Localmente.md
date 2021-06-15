@@ -5,7 +5,7 @@ A seguir apresentamos os passos necessários.
 
 ## Configuração do Ambiente
 
-Para quem usa Linux, não há muito segredo. Basta instalar o python e o Ruby. No windows é um pouco mais complicado, pois as dependências não são 100% compatíveis com o Windows. Então, o mais recomendado é instalar o subsistema Ubuntu por meio do WSL2. [Neste link](https://gorails.com/setup/windows/10) vocês encontram um tutorial de como fazer isso. 
+Para quem usa Linux, não há muito segredo. Basta instalar o python, o Ruby e os pacotes descritos mais abaixo. No windows é um pouco mais complicado, pois as dependências não são 100% compatíveis com o Windows. Então, o mais recomendado é instalar o subsistema Ubuntu por meio do WSL2. [Neste link](https://gorails.com/setup/windows/10) vocês encontram um tutorial de como fazer isso. 
 
 Após instalar o WSL, podemos prosseguir com os próximos passos:
 
